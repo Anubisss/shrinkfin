@@ -2,7 +2,7 @@ name: shrinkfin
 
 services:
   shrinkfin:
-    image: shrinkfin:latest
+    image: ghcr.io/anubisss/shrinkfin:latest
     container_name: shrinkfin
     restart: unless-stopped
 
