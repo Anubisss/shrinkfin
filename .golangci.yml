@@ -1,0 +1,20 @@
+version: "2"
+
+linters:
+  # standard = errcheck, govet, ineffassign, staticcheck, unused
+  default: standard
+  enable:
+    - bodyclose # HTTP response bodies are closed (Jellyfin client, proxies)
+    - errorlint # errors are compared/wrapped with errors.Is/As and %w
+    - misspell
+    - nilerr # no "return nil" right after checking err != nil
+    - unconvert # no needless type conversions
+  exclusions:
+    presets:
+      # Don't demand error checks on best-effort calls: Close, Flush, os.Remove,
+      # os.Setenv, fmt.Fprint* (e.g. deferred cleanup, writing to a client).
+      - std-error-handling
+
+formatters:
+  enable:
+    - gofmt

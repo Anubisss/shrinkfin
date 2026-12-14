@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Shrinkfin">
+  <rect class="bg" width="64" height="64" rx="0" fill="#1f2328"/>
+  <!-- A fin above the waterline: Shrinkfin. -->
+  <path d="M17 43 C 26 40, 36 27, 46 13 C 43 25, 42 34, 48 43 Z" fill="#fff"/>
+  <path d="M9 50.5 q 5.75 -4 11.5 0 t 11.5 0 t 11.5 0 t 11.5 0" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

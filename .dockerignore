@@ -1,0 +1,13 @@
+.git
+.github
+.env
+.env.*
+!.env.example
+bin
+output
+data
+web/node_modules
+web/dist
+*.tsbuildinfo
+*.log
+.DS_Store

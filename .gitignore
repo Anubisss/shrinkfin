@@ -1,0 +1,16 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Build output
+/bin/
+/web/dist/
+node_modules/
+*.tsbuildinfo
+
+# Local runtime data
+/output/
+/data/
+*.log
+.DS_Store
